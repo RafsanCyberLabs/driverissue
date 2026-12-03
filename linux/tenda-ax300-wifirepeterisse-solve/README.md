@@ -37,3 +37,18 @@ sudo apt install ./ax300.deb
 ```
 
 Then plug in the Wi-Fi receiver and you're ready to go.
+
+## 🔧 Supported Problems
+
+This repository currently focuses on solutions for:
+
+- Tenda AX300 driver for Ubuntu
+- Tenda AX300 driver for Debian
+- Tenda AX300 Wi-Fi receiver on Linux
+- Tenda AX300 not working on Ubuntu
+- Tenda AX300 USB Wi-Fi adapter on Linux
+- How to install the Tenda AX300 driver
+- Tenda AX300 `.deb` driver installation
+- AX300 Wi-Fi adapter driver for Linux
+
+More **driver fixes, troubleshooting guides, and Linux solutions** will be added over time.
